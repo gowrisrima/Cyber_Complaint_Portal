@@ -1,0 +1,120 @@
+@relation complaints
+
+@attribute text string
+@attribute class {LIKELY_GENUINE,POSSIBLY_FAKE}
+
+@data
+"My phone was stolen near bus stand",LIKELY_GENUINE
+"Someone is controlling my brain using signals",POSSIBLY_FAKE
+"Bike stolen at 9 PM from parking area",LIKELY_GENUINE
+"I am being tracked by aliens",POSSIBLY_FAKE
+"My neighbour is reading my thoughts through television signals",POSSIBLY_FAKE
+"Government satellites are spying on me personally",POSSIBLY_FAKE
+"Aliens hacked my laptop remotely",POSSIBLY_FAKE
+"My boss implanted a chip in my body to monitor me",POSSIBLY_FAKE
+"Secret agents are controlling my house electricity",POSSIBLY_FAKE
+"My thoughts are being broadcast on radio channels",POSSIBLY_FAKE
+"Invisible people are stealing my energy at night",POSSIBLY_FAKE
+"Unknown forces are controlling my bank account magically",POSSIBLY_FAKE
+"Someone is using telepathy to access my passwords",POSSIBLY_FAKE
+"WiFi waves are controlling my actions",POSSIBLY_FAKE
+"Hidden cameras are installed inside my brain",POSSIBLY_FAKE
+"My pet is spying on me for foreign intelligence agency",POSSIBLY_FAKE
+"Time travelers are altering my phone data",POSSIBLY_FAKE
+"Supernatural beings transferred money from my account",POSSIBLY_FAKE
+"My neighbor controls weather to disturb me",POSSIBLY_FAKE
+"My debit card was used for unauthorized online purchases",LIKELY_GENUINE
+"I lost my mobile phone in the metro station yesterday evening",LIKELY_GENUINE
+"Someone transferred money from my UPI account without consent",LIKELY_GENUINE
+"I was cheated through an online job offer scam",LIKELY_GENUINE
+"My Instagram account was hacked and inappropriate posts were uploaded",LIKELY_GENUINE
+"I received a threatening message demanding ransom money",LIKELY_GENUINE
+"Fraudster called pretending to be bank officer and took my OTP",LIKELY_GENUINE
+"My Aadhaar details were misused to open fake bank account",LIKELY_GENUINE
+"I was blackmailed using morphed photos on social media",LIKELY_GENUINE
+"My laptop was stolen from my hostel room",LIKELY_GENUINE
+"Unauthorized withdrawal happened from ATM near city center",LIKELY_GENUINE
+"Online seller took advance payment but did not deliver goods",LIKELY_GENUINE
+"I was scammed through fake cryptocurrency investment scheme",LIKELY_GENUINE
+"Unknown person accessed my net banking and changed password",LIKELY_GENUINE
+"Fake customer care number tricked me into sharing card details",LIKELY_GENUINE
+"My car was stolen from parking lot at 11 PM",LIKELY_GENUINE
+"I received fake KYC update link and lost money",LIKELY_GENUINE
+"Someone created fake WhatsApp profile using my identity",LIKELY_GENUINE
+"My PAN card details were used fraudulently for loan application",LIKELY_GENUINE
+"Money deducted multiple times due to fraudulent transaction",LIKELY_GENUINE
+"Fraudster sent phishing email asking to reset banking password",LIKELY_GENUINE
+"My account was blocked after suspicious login attempt",LIKELY_GENUINE
+"Unknown caller threatened to leak my private information",LIKELY_GENUINE
+"Fake shopping app charged my credit card twice",LIKELY_GENUINE
+"My office bag was stolen from bus during travel",LIKELY_GENUINE
+"Someone withdrew cash from my account using cloned ATM card",LIKELY_GENUINE
+"I was cheated through online matrimonial scam",LIKELY_GENUINE
+"My property documents were forged without my knowledge",LIKELY_GENUINE
+"I received fake courier message containing malware link",LIKELY_GENUINE
+"Scammer impersonated police officer and demanded money",LIKELY_GENUINE
+"My neighbour is using secret rays to control my thoughts",POSSIBLY_FAKE
+"Aliens are sending signals through my television",POSSIBLY_FAKE
+"Government implanted a tracking chip in my body",POSSIBLY_FAKE
+"My phone battery drains because of hidden spy satellites",POSSIBLY_FAKE
+"Invisible forces are transferring money from my account",POSSIBLY_FAKE
+"Time travelers hacked my social media account",POSSIBLY_FAKE
+"Secret society is manipulating my bank transactions",POSSIBLY_FAKE
+"Unknown spirits are controlling my internet connection",POSSIBLY_FAKE
+"My dreams are being monitored by foreign agencies",POSSIBLY_FAKE
+"Radio waves are stealing my personal information",POSSIBLY_FAKE
+"My neighbour hacked my brain using Bluetooth",POSSIBLY_FAKE
+"Hidden cameras are installed inside my thoughts",POSSIBLY_FAKE
+"Magic energy is draining my wallet balance",POSSIBLY_FAKE
+"Someone changed my bank balance using telepathy",POSSIBLY_FAKE
+"Secret satellites are following my movements daily",POSSIBLY_FAKE
+"Unknown hackers from another dimension accessed my account",POSSIBLY_FAKE
+"My shadow is spying on me for intelligence agency",POSSIBLY_FAKE
+"Invisible hackers are living inside my router",POSSIBLY_FAKE
+"My neighbour is using black magic to steal my money",POSSIBLY_FAKE
+"Government robots are monitoring my private life",POSSIBLY_FAKE
+"My thoughts are uploaded to internet without permission",POSSIBLY_FAKE
+"Hidden signals from space are deleting my data",POSSIBLY_FAKE
+"Secret microchips inside currency notes tracking me",POSSIBLY_FAKE
+"Wireless waves are controlling my banking app",POSSIBLY_FAKE
+"Aliens transferred funds from my account last night",POSSIBLY_FAKE
+"I lost my backpack containing important documents on the train",LIKELY_GENUINE
+"My SIM card was swapped without my knowledge and I lost network access",LIKELY_GENUINE
+"Someone logged into my email from another country and deleted files",LIKELY_GENUINE
+"I was charged multiple times for a single online transaction",LIKELY_GENUINE
+"My bank account was debited after clicking a suspicious link",LIKELY_GENUINE
+"I received a fake parcel delivery message and got scammed",LIKELY_GENUINE
+"Unauthorized login attempt detected on my social media account",LIKELY_GENUINE
+"My personal photos were leaked online without my consent",LIKELY_GENUINE
+"I was tricked into installing a fake app that stole my data",LIKELY_GENUINE
+"My UPI account shows transactions I did not authorize",LIKELY_GENUINE
+"I received calls claiming lottery winnings and lost money",LIKELY_GENUINE
+"My device was infected by malware after downloading a file",LIKELY_GENUINE
+"Someone accessed my cloud storage and deleted my documents",LIKELY_GENUINE
+"I was asked to pay fees for a fake internship opportunity",LIKELY_GENUINE
+"My card was used internationally without my permission",LIKELY_GENUINE
+"I noticed unknown devices logged into my account",LIKELY_GENUINE
+"I was redirected to a fake banking site and entered credentials",LIKELY_GENUINE
+"My online subscription was activated without my approval",LIKELY_GENUINE
+"Someone impersonated me and sent messages to my contacts",LIKELY_GENUINE
+"My account details were changed after clicking a suspicious email",LIKELY_GENUINE
+"Signals from outer space are editing my phone contacts",POSSIBLY_FAKE
+"My brain is connected to internet without my consent",POSSIBLY_FAKE
+"Invisible creatures are operating my laptop keyboard",POSSIBLY_FAKE
+"Secret energy waves are modifying my bank transactions",POSSIBLY_FAKE
+"My thoughts are being downloaded by unknown hackers",POSSIBLY_FAKE
+"Someone is controlling my device using mind power",POSSIBLY_FAKE
+"My mobile screen changes automatically due to hidden spirits",POSSIBLY_FAKE
+"Unknown cosmic forces are blocking my account access",POSSIBLY_FAKE
+"My data is being transferred through telepathic signals",POSSIBLY_FAKE
+"Aliens installed a tracking system in my mobile battery",POSSIBLY_FAKE
+"My internet works based on supernatural control",POSSIBLY_FAKE
+"Hidden voices are guiding transactions in my banking app",POSSIBLY_FAKE
+"My device is controlled by unknown parallel universe hackers",POSSIBLY_FAKE
+"Magic signals are unlocking my phone without password",POSSIBLY_FAKE
+"My apps are controlled by invisible beings",POSSIBLY_FAKE
+"Secret frequencies are forcing me to open suspicious links",POSSIBLY_FAKE
+"My phone camera is operated by unknown spiritual forces",POSSIBLY_FAKE
+"My identity is being stolen through dreams",POSSIBLY_FAKE
+"Unknown forces are typing messages on my behalf",POSSIBLY_FAKE
+"My bank account is accessed through supernatural channels",POSSIBLY_FAKE
